@@ -1,0 +1,28 @@
+# 前端依赖
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# 后端构建输出
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# IDE文件
+.vscode/
+.idea/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 上传的文件（避免提交用户上传的图片等）
+backend/uploads/
+frontend/public/uploads/
+
+# 环境变量文件（包含敏感信息）
+.env
+docker-compose.override.yml
